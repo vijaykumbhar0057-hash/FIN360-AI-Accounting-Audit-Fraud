@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "354953dc0bf25bb5be7c",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 25000,
+    "width": 1228.0,
+    "height": 325,
+    "tabOrder": 25000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_metrics"
+                    }
+                  },
+                  "Property": "method"
+                }
+              },
+              "queryRef": "ml_metrics.method",
+              "nativeQueryRef": "method"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_metrics"
+                    }
+                  },
+                  "Property": "M8 Precision"
+                }
+              },
+              "queryRef": "ml_metrics.M8 Precision",
+              "nativeQueryRef": "M8 Precision"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "ml_metrics"
+                    }
+                  },
+                  "Property": "M8 Recall"
+                }
+              },
+              "queryRef": "ml_metrics.M8 Recall",
+              "nativeQueryRef": "M8 Recall"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "ml_metrics"
+                  }
+                },
+                "Property": "method"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Synthetic holdout precision and recall'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "448fc35972195ef9ab5d",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 21000,
+    "width": 1228.0,
+    "height": 325,
+    "tabOrder": 21000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "benford"
+                    }
+                  },
+                  "Property": "digit"
+                }
+              },
+              "queryRef": "benford.digit",
+              "nativeQueryRef": "digit"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "benford"
+                    }
+                  },
+                  "Property": "M8 Observed digit share"
+                }
+              },
+              "queryRef": "benford.M8 Observed digit share",
+              "nativeQueryRef": "M8 Observed digit share"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "benford"
+                    }
+                  },
+                  "Property": "M8 Benford share"
+                }
+              },
+              "queryRef": "benford.M8 Benford share",
+              "nativeQueryRef": "M8 Benford share"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "benford"
+                  }
+                },
+                "Property": "digit"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'First digit shares | bounded synthetic data'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

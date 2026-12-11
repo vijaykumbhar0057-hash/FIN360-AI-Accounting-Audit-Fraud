@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "1bc712fedb3058e28779",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 11000,
+    "width": 1228.0,
+    "height": 575,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "statements"
+                    }
+                  },
+                  "Property": "section"
+                }
+              },
+              "queryRef": "statements.section",
+              "nativeQueryRef": "section"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "statements"
+                    }
+                  },
+                  "Property": "line_item"
+                }
+              },
+              "queryRef": "statements.line_item",
+              "nativeQueryRef": "line_item"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "statements"
+                    }
+                  },
+                  "Property": "amount"
+                }
+              },
+              "queryRef": "statements.amount",
+              "nativeQueryRef": "amount"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'P&L, balance sheet, cash flow | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

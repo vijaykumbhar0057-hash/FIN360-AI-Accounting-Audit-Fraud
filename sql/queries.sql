@@ -1,0 +1,12 @@
+SELECT period,revenue,pat,cfo,cash_earnings_gap FROM history ORDER BY period;
+SELECT entry_id,SUM(debit)-SUM(credit) AS difference FROM journal GROUP BY entry_id HAVING difference<>0;
+SELECT SUM(closing_debit) AS dr,SUM(closing_credit) AS cr FROM trial_balance;
+SELECT section,line_item,amount FROM statements;
+SELECT vendor,invoice_no,COUNT(*) AS duplicates FROM p2p GROUP BY vendor,invoice_no HAVING COUNT(*)>1;
+SELECT txn_id,invoice_amount,po_amount,grn_amount FROM p2p WHERE ABS(invoice_amount-po_amount)>100 OR ABS(invoice_amount-grn_amount)>100;
+SELECT customer,SUM(outstanding) AS overdue FROM o2c WHERE overdue_days>0 GROUP BY customer ORDER BY overdue DESC;
+SELECT cycle,control,COUNT(*) AS events FROM exceptions GROUP BY cycle,control;
+SELECT digit,observed_share,expected_share,absolute_gap FROM benford ORDER BY digit;
+SELECT method,tp,tn,fp,fn,precision,recall FROM ml_metrics;
+SELECT method,selected,flagged,sample_value FROM sample_summary;
+SELECT status,COUNT(*) AS checks FROM validation GROUP BY status;

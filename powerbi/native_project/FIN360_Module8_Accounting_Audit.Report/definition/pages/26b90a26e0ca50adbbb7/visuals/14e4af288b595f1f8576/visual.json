@@ -1,0 +1,165 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "14e4af288b595f1f8576",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 19000,
+    "width": 1228.0,
+    "height": 575,
+    "tabOrder": 19000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "o2c"
+                    }
+                  },
+                  "Property": "txn_id"
+                }
+              },
+              "queryRef": "o2c.txn_id",
+              "nativeQueryRef": "txn_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "o2c"
+                    }
+                  },
+                  "Property": "customer"
+                }
+              },
+              "queryRef": "o2c.customer",
+              "nativeQueryRef": "customer"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "o2c"
+                    }
+                  },
+                  "Property": "invoice_amount"
+                }
+              },
+              "queryRef": "o2c.invoice_amount",
+              "nativeQueryRef": "invoice_amount"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "o2c"
+                    }
+                  },
+                  "Property": "collected"
+                }
+              },
+              "queryRef": "o2c.collected",
+              "nativeQueryRef": "collected"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "o2c"
+                    }
+                  },
+                  "Property": "outstanding"
+                }
+              },
+              "queryRef": "o2c.outstanding",
+              "nativeQueryRef": "outstanding"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "o2c"
+                    }
+                  },
+                  "Property": "overdue_days"
+                }
+              },
+              "queryRef": "o2c.overdue_days",
+              "nativeQueryRef": "overdue_days"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "o2c"
+                    }
+                  },
+                  "Property": "cutoff_flag"
+                }
+              },
+              "queryRef": "o2c.cutoff_flag",
+              "nativeQueryRef": "cutoff_flag"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "o2c"
+                    }
+                  },
+                  "Property": "limit_flag"
+                }
+              },
+              "queryRef": "o2c.limit_flag",
+              "nativeQueryRef": "limit_flag"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Customer balances and cut-off | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "e5e35c0f210c59ccafe7",
+  "displayName": "02 | Synthetic accounting close",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

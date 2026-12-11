@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "2e9f3e48ac18545082a2",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 14000,
+    "width": 1228.0,
+    "height": 575,
+    "tabOrder": 14000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "adjustments"
+                    }
+                  },
+                  "Property": "standard"
+                }
+              },
+              "queryRef": "adjustments.standard",
+              "nativeQueryRef": "standard"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "adjustments"
+                    }
+                  },
+                  "Property": "item"
+                }
+              },
+              "queryRef": "adjustments.item",
+              "nativeQueryRef": "item"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "adjustments"
+                    }
+                  },
+                  "Property": "amount"
+                }
+              },
+              "queryRef": "adjustments.amount",
+              "nativeQueryRef": "amount"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "adjustments"
+                    }
+                  },
+                  "Property": "scope"
+                }
+              },
+              "queryRef": "adjustments.scope",
+              "nativeQueryRef": "scope"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Illustrative accounting adjustments | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

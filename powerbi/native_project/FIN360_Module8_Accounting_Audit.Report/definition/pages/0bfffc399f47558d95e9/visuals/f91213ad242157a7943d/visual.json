@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "f91213ad242157a7943d",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 29000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 29000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "controls"
+                    }
+                  },
+                  "Property": "cycle"
+                }
+              },
+              "queryRef": "controls.cycle",
+              "nativeQueryRef": "cycle"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "controls"
+                    }
+                  },
+                  "Property": "risk"
+                }
+              },
+              "queryRef": "controls.risk",
+              "nativeQueryRef": "risk"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "controls"
+                    }
+                  },
+                  "Property": "control"
+                }
+              },
+              "queryRef": "controls.control",
+              "nativeQueryRef": "control"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "controls"
+                    }
+                  },
+                  "Property": "evidence"
+                }
+              },
+              "queryRef": "controls.evidence",
+              "nativeQueryRef": "evidence"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "controls"
+                    }
+                  },
+                  "Property": "status"
+                }
+              },
+              "queryRef": "controls.status",
+              "nativeQueryRef": "status"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Risk control matrix; review required'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

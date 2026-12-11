@@ -1,0 +1,8 @@
+source_id,scope,url
+NACL26,"FY26 annual report consolidated FY25 comparative, inherited Module 6 data; fresh spot checks on revenue and CFO; INR lakh converted to crore",https://nsearchives.nseindia.com/annual_reports/AR_29480_NACLIND_2025_2026_A_8366372_29062026162842.pdf
+NSE,"NACL FY26 consolidated revenue, integrated filing",https://nsearchives.nseindia.com/corporate/ixbrl/INTEGRATED_FILING_INDAS_155481_04052026200714_iXBRL_WEB.html
+ICAI1,"Ind AS compendium 2025-26 volume I",https://www.icai.org/post/compendium-of-indian-accounting-standards-year-2025-26-volume-i
+ICAI2,"Ind AS compendium 2025-26 volume II",https://www.icai.org/post/compendium-of-indian-accounting-standards-year-2025-26-volume-ii
+ULB,"Optional real payment fraud benchmark; data not bundled or executed",https://www.openml.org/search?id=1597&type=data
+SYN,"All ledger, invoices, customers, vendors and injected anomaly labels are fictional",Local deterministic generator
+UCI475,"Hooda (2018), Audit Data, DOI 10.24432/C5930Q, CC BY 4.0; optional download, firm-level risk labels not adjudicated fraud",https://archive.ics.uci.edu/dataset/475/audit+data

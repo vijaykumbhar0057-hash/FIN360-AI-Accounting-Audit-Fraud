@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "c76904bf39ab584facb2",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 17000,
+    "width": 1228.0,
+    "height": 575,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "p2p"
+                    }
+                  },
+                  "Property": "txn_id"
+                }
+              },
+              "queryRef": "p2p.txn_id",
+              "nativeQueryRef": "txn_id"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "p2p"
+                    }
+                  },
+                  "Property": "vendor"
+                }
+              },
+              "queryRef": "p2p.vendor",
+              "nativeQueryRef": "vendor"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "p2p"
+                    }
+                  },
+                  "Property": "invoice_no"
+                }
+              },
+              "queryRef": "p2p.invoice_no",
+              "nativeQueryRef": "invoice_no"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "p2p"
+                    }
+                  },
+                  "Property": "invoice_amount"
+                }
+              },
+              "queryRef": "p2p.invoice_amount",
+              "nativeQueryRef": "invoice_amount"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "p2p"
+                    }
+                  },
+                  "Property": "po_amount"
+                }
+              },
+              "queryRef": "p2p.po_amount",
+              "nativeQueryRef": "po_amount"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "p2p"
+                    }
+                  },
+                  "Property": "grn_amount"
+                }
+              },
+              "queryRef": "p2p.grn_amount",
+              "nativeQueryRef": "grn_amount"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "p2p"
+                    }
+                  },
+                  "Property": "rule_flags"
+                }
+              },
+              "queryRef": "p2p.rule_flags",
+              "nativeQueryRef": "rule_flags"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Synthetic supplier invoices; review flags'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

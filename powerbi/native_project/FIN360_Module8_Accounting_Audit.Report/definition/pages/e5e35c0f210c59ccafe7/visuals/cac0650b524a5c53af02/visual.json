@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "cac0650b524a5c53af02",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 7000,
+    "width": 1228.0,
+    "height": 575,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trial_balance"
+                    }
+                  },
+                  "Property": "account"
+                }
+              },
+              "queryRef": "trial_balance.account",
+              "nativeQueryRef": "account"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trial_balance"
+                    }
+                  },
+                  "Property": "category"
+                }
+              },
+              "queryRef": "trial_balance.category",
+              "nativeQueryRef": "category"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trial_balance"
+                    }
+                  },
+                  "Property": "debit_total"
+                }
+              },
+              "queryRef": "trial_balance.debit_total",
+              "nativeQueryRef": "debit_total"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trial_balance"
+                    }
+                  },
+                  "Property": "credit_total"
+                }
+              },
+              "queryRef": "trial_balance.credit_total",
+              "nativeQueryRef": "credit_total"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trial_balance"
+                    }
+                  },
+                  "Property": "closing_debit"
+                }
+              },
+              "queryRef": "trial_balance.closing_debit",
+              "nativeQueryRef": "closing_debit"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "trial_balance"
+                    }
+                  },
+                  "Property": "closing_credit"
+                }
+              },
+              "queryRef": "trial_balance.closing_credit",
+              "nativeQueryRef": "closing_credit"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Account balances | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

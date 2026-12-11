@@ -1,0 +1,53 @@
+M8 Journal entries = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "journal_entries")
+
+M8 Synthetic sales = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "revenue")
+
+M8 Synthetic profit = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "pat")
+
+M8 Total assets = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "assets")
+
+M8 Total liabilities = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "liabilities")
+
+M8 Total equity = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "equity")
+
+M8 Operating cash = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "cfo")
+
+M8 Closing cash = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "cash")
+
+M8 P2P invoices = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "p2p_invoices")
+
+M8 P2P flagged = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "p2p_flagged")
+
+M8 O2C invoices = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "o2c_invoices")
+
+M8 Benford MAD = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "benford_mad")
+
+M8 Holdout records = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "test_records")
+
+M8 Holdout positives = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "test_injected")
+
+M8 Exception events = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "exceptions")
+
+M8 Historical revenue = SELECTEDVALUE('history'[revenue])
+
+M8 Historical PAT = SELECTEDVALUE('history'[pat])
+
+M8 Historical CFO = SELECTEDVALUE('history'[cfo])
+
+M8 Observed digit share = SELECTEDVALUE('benford'[observed_share])
+
+M8 Benford share = SELECTEDVALUE('benford'[expected_share])
+
+M8 Precision = SELECTEDVALUE('ml_metrics'[precision])
+
+M8 Recall = SELECTEDVALUE('ml_metrics'[recall])
+
+M8 Selected = SELECTEDVALUE('sample_summary'[selected])
+
+M8 Flagged = SELECTEDVALUE('sample_summary'[flagged])
+
+M8 Checks = COUNTROWS('validation')
+
+M8 Passed checks = CALCULATE(COUNTROWS('validation'), 'validation'[status] = "PASS")
+
+M8 Failed checks = [M8 Checks] - [M8 Passed checks]

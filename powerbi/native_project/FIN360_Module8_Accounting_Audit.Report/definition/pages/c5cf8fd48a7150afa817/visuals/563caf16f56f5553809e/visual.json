@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "563caf16f56f5553809e",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 22000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 22000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forensic"
+                    }
+                  },
+                  "Property": "indicator"
+                }
+              },
+              "queryRef": "forensic.indicator",
+              "nativeQueryRef": "indicator"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forensic"
+                    }
+                  },
+                  "Property": "value"
+                }
+              },
+              "queryRef": "forensic.value",
+              "nativeQueryRef": "value"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "forensic"
+                    }
+                  },
+                  "Property": "interpretation"
+                }
+              },
+              "queryRef": "forensic.interpretation",
+              "nativeQueryRef": "interpretation"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Historical indicators; mixed units as labelled'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
